@@ -1,0 +1,1164 @@
+[
+  {
+    "id": "descent-from-avernus",
+    "steamApiName": "BG3_Quest01",
+    "name": "Descida de Avernus",
+    "nameEn": "Descent From Avernus",
+    "description": "Tome controle do nautiloide e escape dos Infernos.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/0cb31fd9ec036550a374aa702a37464a98da3bfa.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/0950821dd57b97eb5ce309530dd61f0e3f2e3a6d.jpg",
+    "hidden": false,
+    "category": "ato1",
+    "tags": [],
+    "difficulty": "facil",
+    "missable": false,
+    "steps": [
+      "Complete o prólogo a bordo do nautiloide: liberte Lae'zel e Umbralma (Shadowheart) pelo caminho.",
+      "Siga até o Leme (Helm) e sobreviva ao combate contra os diabretes enquanto o devorador de mentes é libertado.",
+      "Interaja com o transponder do leme, seguindo as instruções do devorador de mentes, para assumir o controle da nave.",
+      "Assista à queda do nautiloide: a conquista desbloqueia ao escapar dos Infernos."
+    ]
+  },
+  {
+    "id": "the-plot-thickens",
+    "steamApiName": "BG3_Quest02",
+    "name": "A Trama se Complica",
+    "nameEn": "The Plot Thickens",
+    "description": "Conclua o Ato I. Adentre um lugar bem mais sombrio.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/628cdbbfd2e731735e4817252ce6633bf3bcd8ed.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/4127925c4aeb79134a98de629e7918ceb776b4fb.jpg",
+    "hidden": true,
+    "category": "ato1",
+    "tags": [],
+    "difficulty": "facil",
+    "missable": false,
+    "steps": [
+      "Antes de partir, termine o que quiser do Ato 1: depois não há volta.",
+      "Escolha uma rota para as Terras Amaldiçoadas pela Sombra: pela Subterrânea (Underdark) até a Forja Grym (Grymforge), ou pela Passagem da Montanha (Mountain Pass) até a Creche githyanki.",
+      "Confirme a viagem no aviso de ponto sem retorno."
+    ],
+    "tips": "Conquistas perdíveis do Ato 1 que ficam para trás: Controle de Pragas, Tirando Sangue, A Ferro e Fogo, Um Destino Atroz e a primeira etapa de Deixem Ela Ir!"
+  },
+  {
+    "id": "the-city-awaits",
+    "steamApiName": "BG3_Quest03",
+    "name": "A Cidade te Espera",
+    "nameEn": "The City Awaits",
+    "description": "Saia do Ato II – Baldur's Gate está logo ali.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/3c6d05ff648b66925238963a658ee307e31ff870.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/092cc30e865fbb0158afe43fb343d6362e9292fa.jpg",
+    "hidden": true,
+    "category": "ato2",
+    "tags": [],
+    "difficulty": "facil",
+    "missable": false,
+    "steps": [
+      "Desfaça a maldição das sombras e invada as Torres do Luar (Moonrise Towers).",
+      "Desça até a colônia dos devoradores de mentes sob as torres e derrote Ketheric Thorm.",
+      "Siga para Baldur's Gate: a conquista desbloqueia ao sair do Ato 2."
+    ],
+    "tips": "Antes do ataque final às torres, faça Fechado a Sete Chaves, Procedimento Não Invasivo e Mão de Vaca."
+  },
+  {
+    "id": "alls-well-that-ends-well",
+    "steamApiName": "BG3_Quest04",
+    "name": "Tudo Acaba Bem se Acaba Bem",
+    "nameEn": "All's Well That Ends Well",
+    "description": "Termine o jogo (com um sincero 'obrigado!' da Larian Studios).",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/ecd435323119579216ebcffebae690ae2e5c13eb.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/c4307d65a1d8c9776f71e73494248b546e4135d8.jpg",
+    "hidden": true,
+    "category": "historia",
+    "tags": [
+      "final",
+      "salve-antes"
+    ],
+    "difficulty": "facil",
+    "missable": false,
+    "steps": [
+      "Avance até o fim do Ato 3 e inicie o ataque final na Cidade Alta.",
+      "Resolva o confronto com o Cérebro de Netheril (Netherbrain) com qualquer escolha de final.",
+      "Assista aos créditos: qualquer final conta."
+    ],
+    "tips": "Faça saves manuais antes das grandes decisões finais. Recarregando, dá para pegar vários finais na mesma jogada."
+  },
+  {
+    "id": "absolute-power-corrupts",
+    "steamApiName": "BG3_Quest05",
+    "name": "Poder Absoluto, Corrupção Absoluta",
+    "nameEn": "Absolute Power Corrupts",
+    "description": "Assuma o controle do Cérebro de Netheril, curve o mundo à sua vontade e reine com terror.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/265327d387174ee2160946bcde392352ce635b88.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/749d41e10cac54dbeb2b377d8bc69b2afdfbae62.jpg",
+    "hidden": true,
+    "category": "historia",
+    "tags": [
+      "final",
+      "salve-antes"
+    ],
+    "difficulty": "media",
+    "missable": false,
+    "steps": [
+      "Aceite o girino astral (Astral-Touched Tadpole) oferecido pelo Imperador e consuma-o: isso libera a opção de dominar o cérebro.",
+      "Leve as três Pedras de Netheril (Netherstones) para o confronto final.",
+      "Diante do Cérebro de Netheril, escolha assumir o controle dele em vez de destruí-lo."
+    ],
+    "tips": "Salve antes de chegar ao cérebro e recarregue para pegar Salvação dos Reinos Esquecidos e os outros finais."
+  },
+  {
+    "id": "hero-of-the-forgotten-realms",
+    "steamApiName": "BG3_Quest06",
+    "name": "A Salvação dos Reinos Esquecidos",
+    "nameEn": "Hero of the Forgotten Realms",
+    "description": "Mate o Cérebro de Netheril, destrua as larvas da Absoluta e salve o dia.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/7648f980938af51c9f1378ec1171673fc8d8d0b4.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/2cb77366c957e8fa3c5eff4fdd7c59ddc5d3c3e4.jpg",
+    "hidden": true,
+    "category": "historia",
+    "tags": [
+      "final",
+      "salve-antes"
+    ],
+    "difficulty": "media",
+    "missable": false,
+    "steps": [
+      "No Ato 3, reúna aliados (missão Reunir os Aliados / Gather Your Allies) para a batalha final.",
+      "Avance pela Cidade Alta até o Cérebro de Netheril.",
+      "Escolha destruir o cérebro (sem dominá-lo) e vença a batalha final."
+    ]
+  },
+  {
+    "id": "sins-of-the-father",
+    "steamApiName": "BG3_Quest07",
+    "name": "Pecados do Pai",
+    "nameEn": "Sins of the Father",
+    "description": "Tome controle do Cérebro de Netheril em nome de Bhaal, semeie caos e reivindique o Trono de Sangue.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/8a149aacb554742ac673bf2531955ce27f4e234c.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/99ab472e0b521c17d3988f54c687635f05bfcabb.jpg",
+    "hidden": true,
+    "category": "historia",
+    "tags": [
+      "perdivel",
+      "final",
+      "dark-urge",
+      "outra-jogada"
+    ],
+    "difficulty": "dificil",
+    "missable": true,
+    "steps": [
+      "Comece uma jogada com a origem Impulso Sombrio (The Dark Urge): só ela tem esse final.",
+      "Siga o caminho de Bhaal ao longo da campanha, aceitando os impulsos e as ofertas dele (veja Abrace o Impulso).",
+      "No confronto final, tome o Cérebro de Netheril em nome de Bhaal e reivindique o Trono de Sangue."
+    ],
+    "tips": "Dá para fazer junto com Abrace o Impulso e Assassinato em Baldur's Gate na mesma jogada."
+  },
+  {
+    "id": "ceremorphosis",
+    "steamApiName": "BG3_Quest08",
+    "name": "Ceremorfose",
+    "nameEn": "Ceremorphosis",
+    "description": "Torne-se devorador de mentes, derrote o Cérebro de Netheril e faça o sacrifício final.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/25eb31d566013ab216bb033cdbea1851d43db6fb.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/a1cb2cc9657751c204666c9e81f74eaabf48d6ee.jpg",
+    "hidden": true,
+    "category": "historia",
+    "tags": [
+      "final",
+      "salve-antes"
+    ],
+    "difficulty": "media",
+    "missable": false,
+    "steps": [
+      "Consuma o girino astral (Astral-Touched Tadpole) para que o seu personagem possa se transformar.",
+      "No Ato 3, ao libertar Orpheus, alguém precisa virar devorador de mentes para vencer o cérebro: ofereça-se você mesmo.",
+      "Complete a transformação e derrote o Cérebro de Netheril."
+    ],
+    "tips": "Karlach e Orpheus também podem se oferecer. Para a conquista, quem se transforma tem que ser o seu personagem."
+  },
+  {
+    "id": "roleplayer",
+    "steamApiName": "BG3_Quest09",
+    "name": "Interpretação Impecável",
+    "nameEn": "Roleplayer",
+    "description": "Complete dez objetivos da história pessoal em uma única aventura. Entre no personagem.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/9c1231f530788d9aa21e1a858fbb9e85e0cb64f8.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/6b55d2fb4ef8fbf7fe7605b561b95a762ea74ded.jpg",
+    "hidden": false,
+    "category": "geral",
+    "tags": [
+      "cumulativa"
+    ],
+    "difficulty": "facil",
+    "missable": false,
+    "steps": [
+      "Cada antecedente (Background) tem objetivos que dão Inspiração quando você age de acordo com ele.",
+      "Observe o aviso de Inspiração após escolhas coerentes. Os antecedentes dos companheiros também contam.",
+      "Acumule 10 objetivos de antecedente na mesma jogada. Geralmente acontece de forma natural até o Ato 2."
+    ],
+    "tips": "Um grupo com antecedentes variados acelera bastante."
+  },
+  {
+    "id": "bedrolls-and-breakfast",
+    "steamApiName": "BG3_Quest10",
+    "name": "Sono Reparador",
+    "nameEn": "Bedrolls and Breakfast",
+    "description": "Faça quatro descansos longos completos em uma única aventura. Quem disse que heróis não cansam?",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/47daa8cf213809978d0f2ba9b514942c864ce452.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/042a397825694c4147bf6fc9bd580890b71573e7.jpg",
+    "hidden": false,
+    "category": "geral",
+    "tags": [
+      "cumulativa"
+    ],
+    "difficulty": "facil",
+    "missable": false,
+    "steps": [
+      "Junte Suprimentos de Acampamento (comida e bebida). Um descanso completo custa 40 pontos.",
+      "No acampamento, faça um Descanso Longo usando suprimentos suficientes.",
+      "Repita 4 vezes na mesma jogada."
+    ]
+  },
+  {
+    "id": "expand-your-mind",
+    "steamApiName": "BG3_Quest11",
+    "name": "Expansão da Consciência",
+    "nameEn": "Expand Your Mind",
+    "description": "Consuma um parasita e desbloqueie um novo poder. O que é isso se contorcendo aí dentro?",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/279a9b7a2d50b65b6b30a939bbceffd556bb10ff.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/e7a5d4f01f2cb3a85931c5eb62fc22e4c06dc7e6.jpg",
+    "hidden": true,
+    "category": "ato1",
+    "tags": [],
+    "difficulty": "facil",
+    "missable": false,
+    "steps": [
+      "Consiga um girino de devorador de mentes. Há vários no Ato 1, com inimigos e em locais ligados ao Absoluto.",
+      "No inventário, use Consumir no girino.",
+      "Abra a aba de Poderes Ilitídeos e desbloqueie um poder."
+    ],
+    "tips": "Alguns companheiros desaprovam o uso de girinos."
+  },
+  {
+    "id": "dig-for-victory",
+    "steamApiName": "BG3_Quest12",
+    "name": "A Vitória é Mais Embaixo",
+    "nameEn": "Dig for Victory",
+    "description": "Desenterre cinco baús em uma única sessão. Tesouros, muitos tesouros!",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/0dfd51a7ae1c5e122d1b46051d23234f5c5f681d.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/6ed09414918b95892c3c26558c800de7e79de03c.jpg",
+    "hidden": false,
+    "category": "geral",
+    "tags": [
+      "cumulativa"
+    ],
+    "difficulty": "facil",
+    "missable": false,
+    "steps": [
+      "Carregue uma Pá (Shovel) no inventário. Elas são comuns no Ato 1.",
+      "Passe nos testes de Percepção perto de montes de terra revirada (aparece o ícone de cavar).",
+      "Desenterre 5 baús na mesma jogada."
+    ],
+    "tips": "Ponha o personagem com mais Percepção na frente do grupo."
+  },
+  {
+    "id": "no-penny-required",
+    "steamApiName": "BG3_Quest13",
+    "name": "Livro Aberto",
+    "nameEn": "No Penny Required",
+    "description": "Use Detectar Pensamentos com sucesso para invadir os pensamentos de alguém.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/c77588e8a25741098ac71ae64f4b08d84e357310.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/b2c45774e06a96ac4c091aa6525d1f3b389c499c.jpg",
+    "hidden": false,
+    "category": "geral",
+    "tags": [],
+    "difficulty": "facil",
+    "missable": false,
+    "steps": [
+      "Tenha alguém com a magia Detectar Pensamentos (Detect Thoughts): bardo, feiticeiro, mago ou bruxo, ou use um pergaminho.",
+      "Em uma conversa, escolha a opção [Detectar Pensamentos] quando ela aparecer.",
+      "Passe no teste para ler os pensamentos do NPC."
+    ]
+  },
+  {
+    "id": "escapologist",
+    "steamApiName": "BG3_Quest14",
+    "name": "Escapologia",
+    "nameEn": "Escapologist",
+    "description": "Fuja de sua cela após uma prisão. Você não era radical?",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/c182dd661aaf764f1eb3c008c9c9d8720540c19e.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/59291415e026f667b59aabca48692c6c94846021.jpg",
+    "hidden": false,
+    "category": "ato3",
+    "tags": [],
+    "difficulty": "media",
+    "missable": false,
+    "steps": [
+      "Em Baldur's Gate (Ato 3), seja pego cometendo um crime pelo Punho Flamejante (Flaming Fist) e aceite ser preso.",
+      "Você é levado para a prisão da Fortaleza Rocha de Wyrm (Wyrm's Rock).",
+      "Fuja da cela, abrindo a fechadura, usando magia de teleporte ou achando uma passagem, e saia da prisão."
+    ],
+    "tips": "Salve antes de se entregar."
+  },
+  {
+    "id": "outsourcing",
+    "steamApiName": "BG3_Quest15",
+    "name": "Terceirização",
+    "nameEn": "Outsourcing",
+    "description": "Contrate um mercenário. Use-o para amizade ou como bucha de canhão – ninguém está julgando.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/72946052dfb7db04018e90e43fa239a1f1855e67.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/03158bd6dfa768f111c3666c46b39f77b2d3ca61.jpg",
+    "hidden": false,
+    "category": "ato1",
+    "tags": [],
+    "difficulty": "facil",
+    "missable": false,
+    "steps": [
+      "Ato 1: encontre Funestus (Withers) na Cripta Úmida (Dank Crypt), sob as ruínas perto do local da queda.",
+      "Fale com ele para que ele vá ao seu acampamento.",
+      "Quando a opção aparecer, fale com Funestus, escolha contratar um mercenário (hireling) e pague a taxa."
+    ]
+  },
+  {
+    "id": "jack-of-all-trades",
+    "steamApiName": "BG3_Quest16",
+    "name": "Pau pra Toda Obra",
+    "nameEn": "Jack-of-all-Trades",
+    "description": "Experimente todas as classes em uma única aventura sem pedir a Funestus para mudar seu personagem.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/5f62e2f146d67732fe8a8dc02a322cf1f3a2c600.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/6ebc28450f801a7ef77ba241f98d01c2a2951696.jpg",
+    "hidden": false,
+    "category": "geral",
+    "tags": [
+      "cumulativa"
+    ],
+    "difficulty": "media",
+    "missable": false,
+    "steps": [
+      "Na mesma jogada, coloque pelo menos 1 nível em cada uma das 12 classes, distribuído entre os membros do grupo (mercenários contam).",
+      "Faça isso pelas subidas de nível normais (multiclasse), sem pedir a Funestus para refazer personagens.",
+      "Ao fechar a 12ª classe diferente, a conquista desbloqueia."
+    ],
+    "tips": "Mercenários são ideais: dá para gastar os níveis deles nas classes que faltam sem estragar seus personagens principais."
+  },
+  {
+    "id": "homebrewer",
+    "steamApiName": "BG3_Quest17",
+    "name": "Criador de Conteúdo",
+    "nameEn": "Homebrewer",
+    "description": "Crie três soluções alquímicas únicas em uma única aventura. Saúde!",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/6d417ad8e5789c17018533c40471d29a73d2228b.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/164437109bd5008a106201a03e166702e5e00fcd.jpg",
+    "hidden": false,
+    "category": "geral",
+    "tags": [
+      "cumulativa"
+    ],
+    "difficulty": "facil",
+    "missable": false,
+    "steps": [
+      "Colete plantas e cogumelos de alquimia pelo mapa.",
+      "Abra o menu de Alquimia e use Extrair para obter os extratos.",
+      "Crie 3 soluções diferentes (poções, elixires, óleos) na mesma jogada."
+    ]
+  },
+  {
+    "id": "you-have-two-hands-for-a-reason",
+    "steamApiName": "BG3_Quest18",
+    "name": "Vantagens de ter Duas Mãos",
+    "nameEn": "You Have Two Hands for a Reason",
+    "description": "Faça carinho no Coçada e no Urso-Coruja ao mesmo tempo – a maior alegria para qualquer aventureiro.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/8418d590e2386af37de617f855acce42c1b9d1bc.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/eb31bf50dd62c7c0a6d0092bee088559e47c61fd.jpg",
+    "hidden": true,
+    "category": "companheiros",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "media",
+    "missable": true,
+    "steps": [
+      "Ato 1: recrute Coçada (Scratch), o cachorro que fica junto ao corpo do dono a nordeste da Vila Arruinada (Blighted Village).",
+      "Ato 1: no Ninho da Ursa-Coruja (Owlbear Nest), derrote a mãe e poupe o filhote.",
+      "Ato 2: na Pousada Última Luz (Last Light Inn), ajude o filhote para que ele vá ao seu acampamento.",
+      "No acampamento, com os dois por perto, interaja para fazer carinho nos dois ao mesmo tempo."
+    ]
+  },
+  {
+    "id": "rude-crude-and-full-of-attitude",
+    "steamApiName": "BG3_Quest19",
+    "name": "Linda, Louca e Mimada",
+    "nameEn": "Rude, Crude, and Full of Attitude",
+    "description": "Encontre e invoque a Quasit Pá. Ou o nome dela é... Garfo? Talvez Cesta?",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/9a4fe5d73069cbde1bc75bfaf9d296591de13701.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/15c53648c4aa9f05bef567e84a3fa0d8e5d5f2a1.jpg",
+    "hidden": true,
+    "category": "ato1",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "facil",
+    "missable": true,
+    "steps": [
+      "Ato 1: na Vila Arruinada (Blighted Village), desça ao Porão do Boticário (Apothecary's Cellar).",
+      "Mova a estante e, ao entrar na sala cavernosa, abra o caixão à direita (perto de X: -666, Y: -332).",
+      "Pegue o Pergaminho de Invocar Quasit (Summon Quasit) e use-o: Pá (Shovel) aparece e a conquista desbloqueia."
+    ],
+    "tips": "Um mago pode transcrever o pergaminho para o grimório e invocá-la sempre."
+  },
+  {
+    "id": "forged-in-blood-and-fire",
+    "steamApiName": "BG3_Quest20",
+    "name": "A Ferro e Fogo",
+    "nameEn": "Forged in Blood and Fire",
+    "description": "Crie um item na Forja de Adamantina.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/a00e6ad2d3d84c4649654ce74a82cc2fa96cf3cf.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/0db20ed8095106be54f7ced1c60f3540c77b8941.jpg",
+    "hidden": true,
+    "category": "ato1",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "media",
+    "missable": true,
+    "steps": [
+      "Ato 1: chegue à Forja Grym (Grymforge) pela Subterrânea (Underdark).",
+      "Consiga um Molde de Forja e Minério de Mithral (Mithral Ore) na região da forja.",
+      "No salão da Forja de Adamantina, derrote o golem Grym (veja Um Destino Atroz) e abra o fluxo de lava.",
+      "Coloque molde e minério na forja e crie o item."
+    ]
+  },
+  {
+    "id": "under-lock-and-key",
+    "steamApiName": "BG3_Quest21",
+    "name": "Fechado a Sete Chaves",
+    "nameEn": "Under Lock and Key",
+    "description": "Resgate todos os prisioneiros das profundezas de Torres do Luar em uma aventura.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/fa32d7bc3e9a30744f2a9b66c2fed4d9246b68a0.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/68b09cd38809a0ac26bf7f9eac5e35e7fbd92e92.jpg",
+    "hidden": true,
+    "category": "ato2",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "dificil",
+    "missable": true,
+    "steps": [
+      "Ato 2: infiltre-se nas Torres do Luar (Moonrise Towers) e desça até a prisão.",
+      "Antes de soltar alguém, elimine os Olhos Vigilantes (Scrying Eyes) e os guardas.",
+      "Liberte todos os prisioneiros e entregue a Wulbren o martelo dele (ou qualquer arma de concussão).",
+      "Escolte todos até a saída sem que ninguém morra."
+    ],
+    "tips": "Faça antes de atacar as torres com Jaheira. Durante a fuga, os guardas tentam matar os prisioneiros."
+  },
+  {
+    "id": "she-cannot-be-caged",
+    "steamApiName": "BG3_Quest22",
+    "name": "Deixem Ela Ir!",
+    "nameEn": "She Cannot Be Caged!",
+    "description": "Resgate Sazza do santuário dos druidas, acampamento goblin e Torres do Luar em uma única aventura.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/f533118fcd650c20ef740d6440ed4b766c36352c.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/938724ca2cca38728e1243a024091fdaf8346c1c.jpg",
+    "hidden": true,
+    "category": "ato1",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "dificil",
+    "missable": true,
+    "steps": [
+      "Bosque Esmeralda (Ato 1): convença os tieflings a não matar a goblin Sazza e ajude-a a fugir pela caverna ou pelo portão principal.",
+      "Acampamento Goblin: quando Minthara perguntar, defenda Sazza (\"ela não sabia de nada\").",
+      "Volte ao Bosque e resolva o ataque (traindo Zevlor ou enfrentando Minthara). Minthara ainda pode ser recrutada se for nocauteada, não morta.",
+      "Ato 2, Torres do Luar: antes de atacar as torres ou entrar no Pendor Sombrio, interceda pelos goblins junto a Ketheric e Z'rell e liberte Sazza."
+    ],
+    "tips": "Sazza pode morrer no Ato 2 mesmo estando viva no fim do Ato 1. Salve com frequência."
+  },
+  {
+    "id": "taking-blood",
+    "steamApiName": "BG3_Quest23",
+    "name": "Tirando Sangue",
+    "nameEn": "Taking Blood",
+    "description": "Roube o Sangue de Lathander debaixo do Mosteiro Rosamanhã.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/cc1a63fce03ab5580530c8efcef4a86a46708a39.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/f3231abe1436a3b8211233dfb2e1e116e8e79fd5.jpg",
+    "hidden": true,
+    "category": "ato1",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "media",
+    "missable": true,
+    "steps": [
+      "Ato 1: vá pela Passagem da Montanha (Mountain Pass) até a trilha do Mosteiro Rosamanhã (Rosymorn Monastery).",
+      "Encontre a entrada da Cripta do Mestre da Aurora (Dawnmaster's Crypt) sob as ruínas do mosteiro.",
+      "Resolva o enigma da cripta e pegue a maça Sangue de Lathander (Blood of Lathander).",
+      "Fuja rápido: a sala é selada e começa a disparar raios de luz."
+    ],
+    "tips": "Só é possível pela rota da montanha, antes de sair do Ato 1."
+  },
+  {
+    "id": "leave-no-one-behind",
+    "steamApiName": "BG3_Quest24",
+    "name": "Ninguém Fica Para Trás",
+    "nameEn": "Leave No One Behind",
+    "description": "Salve todos os refugiados tieflings possíveis durante o jogo em uma única aventura.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/cca40bc98c6fb9c7a84e10256866157d5157e060.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/5a90e4f09835d714c8da82374a450d116b3d272f.jpg",
+    "hidden": true,
+    "category": "geral",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "dificil",
+    "missable": true,
+    "steps": [
+      "Ato 1: salve os refugiados no Bosque Esmeralda. Não conclua o Rito dos Espinhos e mantenha Zevlor vivo.",
+      "Ato 2: defenda a Pousada Última Luz, proteja Isobel, resgate Canção Noturna (Nightsong) e liberte Cal, Danis, Lakrissa e Lia nas Torres do Luar.",
+      "Ato 3: se lutar contra Lorroakan, Rolan não pode morrer. Mol tem que sobreviver à briga da Guilda com os Zhentarim. Se Zevlor for convocado para a batalha final, ele também precisa sobreviver."
+    ],
+    "tips": "Jogando de Impulso Sombrio, nocauteie Alfira sem matá-la na noite especial do descanso longo."
+  },
+  {
+    "id": "murder-in-baldurs-gate",
+    "steamApiName": "BG3_Quest25",
+    "name": "Assassinato em Baldur's Gate",
+    "nameEn": "Murder in Baldur's Gate",
+    "description": "Cubra as ruas de Baldur's Gate de sangue. Torne-se um Assassino Profano de Bhaal.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/f700d8870a67e86b69c9fa66e02b805735e18e36.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/d367f18a90c4ebd5f5ba852042be6a01adab68ab.jpg",
+    "hidden": true,
+    "category": "ato3",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "media",
+    "missable": true,
+    "steps": [
+      "Ato 3: na Cidade Baixa, siga a missão Investigar os Assassinatos (Investigate the Murders).",
+      "Entre no Tribunal do Assassinato (Murder Tribunal) pelas Lápides de Candulhallow, a nordeste da Taverna Canção Élfica (Elfsong), mostrando a bolsa de mãos ou a mão decepada de Dribbles.",
+      "Aceite a missão Impressionar o Tribunal do Assassinato e cumpra o assassinato pedido pelos bhaalistas.",
+      "Faça o batismo na piscina de sangue (se a cena não começar, fale com Sarevok). A conquista desbloqueia ao sair da piscina."
+    ]
+  },
+  {
+    "id": "mind-blown",
+    "steamApiName": "BG3_Quest26",
+    "name": "Os Brutos Também Amam",
+    "nameEn": "Mind Blown",
+    "description": "Comece um romance com o Imperador.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/815c476427127cf4fed9cfb4bf7a0b0290e01733.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/f87a62accfa59fb5f968cceacf189eee7497f7fd.jpg",
+    "hidden": true,
+    "category": "companheiros",
+    "tags": [
+      "perdivel",
+      "romance"
+    ],
+    "difficulty": "media",
+    "missable": true,
+    "steps": [
+      "Mantenha uma boa relação com o Imperador (o guardião) e aceite a ajuda dele ao longo dos atos.",
+      "No Ato 3, depois da revelação da verdadeira forma do Imperador, aceite a proposta de intimidade quando ele a fizer.",
+      "A conquista desbloqueia ao consumar o romance."
+    ]
+  },
+  {
+    "id": "kill-two-birds-with-one-gnome",
+    "steamApiName": "BG3_Quest27",
+    "name": "Matar Dois Coelhos com Uma Gnomada",
+    "nameEn": "Kill Two Birds With One Gnome",
+    "description": "Use um inimigo como arma improvisada contra outro.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/4d651ac095d988353bb73662b37b4c9f049a8ea2.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/f0124a5113d5c20c48e80a4deb5994d2be348966.jpg",
+    "hidden": false,
+    "category": "geral",
+    "tags": [],
+    "difficulty": "facil",
+    "missable": false,
+    "steps": [
+      "Use um personagem com muita Força (Bárbaro ou Guerreiro, ou com o Elixir de Força do Gigante da Colina).",
+      "Escolha um inimigo pequeno ou leve, como um gnomo, goblin ou kobold.",
+      "Use esse inimigo como arma improvisada contra outro inimigo."
+    ],
+    "tips": "Segundo a bg3.wiki, o arremesso comum pode não contar: a criatura tem que ser usada como arma improvisada corpo a corpo."
+  },
+  {
+    "id": "busker",
+    "steamApiName": "BG3_Quest28",
+    "name": "Artista de Rua",
+    "nameEn": "Busker",
+    "description": "Ganhe cem moedas de ouro em uma única aventura tocando músicas doces e encantadoras.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/edfa43e6937d245c903c51d91826fa1ce6f7bcd6.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/dffac3c431ff07d705ae86cfad147f1a490b39be.jpg",
+    "hidden": false,
+    "category": "geral",
+    "tags": [
+      "cumulativa"
+    ],
+    "difficulty": "facil",
+    "missable": false,
+    "steps": [
+      "Equipe um instrumento musical (alaúde, flauta, tambor etc.). Vários aparecem no Ato 1.",
+      "Perto de grupos de NPCs, use a ação Tocar Instrumento (Perform) e passe no teste de Atuação.",
+      "Acumule 100 de ouro em gorjetas na mesma jogada. Cada grupo paga uma vez só."
+    ],
+    "tips": "Carisma e Atuação altos, como os de um bardo, rendem mais por apresentação."
+  },
+  {
+    "id": "action-surge",
+    "steamApiName": "BG3_Quest29",
+    "name": "Rajada de Ação",
+    "nameEn": "Action Surge",
+    "description": "Execute cinco ataques em um turno. Seus inimigos não saberão o que os atingiu (literalmente).",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/701e6a0e4e6cdc8c1b246963bf81d51b05f08974.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/3a9cc6e18cfd7ebf7d4d94d7d1091d27329bcfb4.jpg",
+    "hidden": false,
+    "category": "geral",
+    "tags": [],
+    "difficulty": "media",
+    "missable": false,
+    "steps": [
+      "Use um Guerreiro de nível 5 ou mais (Ataque Extra = 2 ataques por ação).",
+      "No mesmo turno, use Surto de Ação (Action Surge) para mais 2 ataques.",
+      "Consiga o 5º ataque com Velocidade (Haste) ou Poção de Velocidade."
+    ],
+    "tips": "Alternativa: Monge com Ataque Extra, Rajada de Golpes e Velocidade."
+  },
+  {
+    "id": "fists-of-fury",
+    "steamApiName": "BG3_Quest30",
+    "name": "Punhos da Fúria",
+    "nameEn": "Fists of Fury",
+    "description": "Mate um personagem com um ataque desarmado.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/1b5f21f0b5669fe05af00532d548e203a8cddd92.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/5d6a1f80a5e816ee90bab4d96656219e30903fb5.jpg",
+    "hidden": false,
+    "category": "geral",
+    "tags": [],
+    "difficulty": "facil",
+    "missable": false,
+    "steps": [
+      "Deixe um inimigo com pouca vida.",
+      "Finalize-o com o Ataque Desarmado (Unarmed Strike) da barra de ações. Um Monge facilita."
+    ]
+  },
+  {
+    "id": "devils-in-the-details",
+    "steamApiName": "BG3_Quest31",
+    "name": "O Diabo Mora nos Detalhes",
+    "nameEn": "Devil's in the Details",
+    "description": "Derrote o Comandante Zhalk no Nautiloide.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/bbceefbcd994db5b4f7367e3fcb46fe0facd4ffb.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/26156176d423eafd2e71feebda09c85a842d84d5.jpg",
+    "hidden": false,
+    "category": "ato1",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "dificil",
+    "missable": true,
+    "steps": [
+      "Recrute Lae'zel e Umbralma no nautiloide e salve antes de entrar no Leme.",
+      "No Leme, o Comandante Zhalk (cambion) entra na luta. A batalha acaba sozinha após algumas rodadas, então é preciso matá-lo antes disso.",
+      "Concentre todo o dano nele (ataques furtivos de Astarion, Raio Guia de Umbralma) e ignore os diabretes."
+    ],
+    "tips": "Só existe no prólogo. A espada dele, a Lâmina Ardente Eterna (Everburn Blade), fica como recompensa."
+  },
+  {
+    "id": "pest-control",
+    "steamApiName": "BG3_Quest32",
+    "name": "Controle de Pragas",
+    "nameEn": "Pest Control",
+    "description": "Mate a aranha interplanar matriarca antes que seus ovos choquem. Por que elas têm tantas pernas?",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/f9353502a5d66c5160f1474c50c86c521e0481fa.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/94cf2cb0837eec87af76d5e6a0833f6f6746145a.jpg",
+    "hidden": true,
+    "category": "ato1",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "media",
+    "missable": true,
+    "steps": [
+      "Ato 1: entre nas Profundezas Sussurrantes (Whispering Depths) pelo poço no centro da Vila Arruinada ou quebrando a parede do porão do ferreiro.",
+      "Há 3 grupos de ovos em plataformas de pedra. A matriarca tem que morrer antes que algum eclodir.",
+      "Em furtividade, vá até as duas plataformas mais distantes dela e destrua esses ovos primeiro.",
+      "Concentre o dano na Matriarca Aranha de Fase. Ela costuma usar Salto Etéreo para teleportar até um grupo de ovos."
+    ]
+  },
+  {
+    "id": "a-grym-fate",
+    "steamApiName": "BG3_Quest33",
+    "name": "Um Destino Atroz",
+    "nameEn": "A Grym Fate",
+    "description": "Mate o golem de adamantina sem usar o martelo da forja.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/9566097d88eea8346c15e9287b6747738966b71b.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/f457149dde2aae87e15e32bcbf06e5b25b20184b.jpg",
+    "hidden": true,
+    "category": "ato1",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "dificil",
+    "missable": true,
+    "steps": [
+      "Ato 1: na Forja de Adamantina (Grymforge), enfrente o golem Grym sem acionar a alavanca do martelo da forja.",
+      "Abra o fluxo de lava (roda) e atraia Grym até a lava: superaquecido, ele fica vulnerável a dano de concussão.",
+      "Ataque com armas de concussão (martelos e maças) enquanto ele está aquecido. À distância também funciona, já que ele não tem ataques à distância."
+    ],
+    "tips": "É uma luta longa. Use um tanque para segurar a atenção do golem e nunca puxe a alavanca do martelo."
+  },
+  {
+    "id": "non-invasive-procedure",
+    "steamApiName": "BG3_Quest34",
+    "name": "Procedimento Não Invasivo",
+    "nameEn": "Non-Invasive Procedure",
+    "description": "Mate o cirurgião sem deixá-lo usar suas habilidades cirúrgicas em combate.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/1b13d21263e349b19a82788b63fed05e5b3c5877.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/30544be3da4df4a803371dfee3bf211abae8f5a5.jpg",
+    "hidden": false,
+    "category": "ato2",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "media",
+    "missable": true,
+    "steps": [
+      "Ato 2: na Casa da Cura (House of Healing), nas Terras Amaldiçoadas pela Sombra, encontre o Cirurgião Malus Thorm e as quatro \"irmãs\".",
+      "Inicie combate. Convencê-lo a deixar as irmãs operarem nele não conta.",
+      "Mate as irmãs primeiro (elas atordoam e prendem o grupo) e imobilize Malus, que ressuscita as irmãs com um toque."
+    ],
+    "tips": "Antes da luta, dá para convencê-lo de que as irmãs devem praticar umas nas outras, o que deixa o combate mais fácil."
+  },
+  {
+    "id": "penny-pincher",
+    "steamApiName": "BG3_Quest35",
+    "name": "Mão de Vaca",
+    "nameEn": "Penny Pincher",
+    "description": "Derrote a exatora sem deixá-la usar ouro contra você – excelente planejamento financeiro.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/969cc50dcb65bc3993966fba3b732227db209472.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/486641391fb2de3cdfa41598c1e90fc3bf621200.jpg",
+    "hidden": false,
+    "category": "ato2",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "dificil",
+    "missable": true,
+    "steps": [
+      "Ato 2: no Pedágio de Reithwin (Reithwin Tollhouse), no caminho para as Torres do Luar, fale com a Coletora de Pedágio, Gerringothe Thorm.",
+      "Leve a conversa ao combate. Pagar 5.000 de ouro pelo visto resolve a situação, mas não dá a conquista.",
+      "Derrote-a antes que ela use ouro contra o grupo: concentre dano de explosão logo nas primeiras rodadas."
+    ],
+    "tips": "Os jogadores relatam resultados diferentes quando ela morre durante o diálogo. Para garantir, mate-a em combate."
+  },
+  {
+    "id": "no-free-lunches",
+    "steamApiName": "BG3_Quest36",
+    "name": "Não Existe Almoço Grátis",
+    "nameEn": "No Free Lunches",
+    "description": "Derrote o apóstolo de Myrkul antes que ele consuma qualquer necromita.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/dadbc866606e4b4464fcdbf6684e3f2ec207ad73.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/fc9dba1e459a3b8596ab348856ccd2d7ce1c3ed7.jpg",
+    "hidden": true,
+    "category": "ato2",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "dificil",
+    "missable": true,
+    "steps": [
+      "Fim do Ato 2: depois da primeira fase contra Ketheric Thorm, ele se transforma no Apóstolo de Myrkul.",
+      "Antes que ele consuma algum necromita, mate todos com dano em área ou derrote o Apóstolo com dano concentrado.",
+      "Prepare Velocidade (Haste), poções e bom posicionamento antes de iniciar a segunda fase."
+    ]
+  },
+  {
+    "id": "fancy-footwork",
+    "steamApiName": "BG3_Quest37",
+    "name": "Dança Elegante",
+    "nameEn": "Fancy Footwork",
+    "description": "Derrotar Gortash sem que uma única armadilha seja acionada – mais fácil falar do que fazer.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/ae3adaf3d6f530e91b33975acdd30e7f7031437a.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/c5549e2df862671ed14db87d3650f9f91907438e.jpg",
+    "hidden": false,
+    "category": "ato3",
+    "tags": [
+      "perdivel",
+      "salve-antes"
+    ],
+    "difficulty": "dificil",
+    "missable": true,
+    "steps": [
+      "Salve antes da coroação de Gortash na Fortaleza Rocha de Wyrm (Wyrm's Rock).",
+      "Opção 1: limpe as armadilhas com ataques à distância a partir da sala de preparação (entre pela encosta, trepadeiras e andaimes) e abra um espaço seguro na sala do chefe.",
+      "Opção 2: antes da coroação, use Guardiões Espirituais para conduzi-lo até a varanda atrás do salão e jogue-o de lá com o Elixir de Força do Gigante da Colina.",
+      "Derrote Gortash sem que nenhuma armadilha seja acionada."
+    ],
+    "tips": "Matá-lo pela opção 2 deixa a fortaleza hostil, e você perde o resgate do Grão-Duque e dos prisioneiros. Recarregue depois de pegar a conquista."
+  },
+  {
+    "id": "first-blood",
+    "steamApiName": "BG3_Quest38",
+    "name": "Sangue Originário",
+    "nameEn": "First Blood",
+    "description": "Mate Orin enquanto seus asseclas estão realizando o cântico ritualístico.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/bd574766f04f7d47c4bc0639344ef0561e0cc310.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/8cf23079ac8380b485509a0b9be4a8192739b7c1.jpg",
+    "hidden": true,
+    "category": "ato3",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "dificil",
+    "missable": true,
+    "steps": [
+      "Ato 3: chegue ao Templo de Bhaal (pelo Tribunal do Assassinato / cripta bhaalista) para enfrentar Orin.",
+      "No início da luta, os cultistas começam um cântico ritualístico.",
+      "Mate Orin enquanto o cântico ainda acontece: concentre todo o dano nela logo nas primeiras rodadas."
+    ],
+    "tips": "Prepare Velocidade, pergaminhos e poções antes de falar com ela."
+  },
+  {
+    "id": "interfectorem-draconis",
+    "steamApiName": "BG3_Quest39",
+    "name": "Mata-dragões",
+    "nameEn": "Interfectorem Draconis",
+    "description": "Mate o dragão vermelho na Cidade Alta.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/3d7168b924848191b7914dfef2116d96e249bbf0.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/4276fdf528e2b315c7569f174dfde3ce27dbfabf.jpg",
+    "hidden": true,
+    "category": "historia",
+    "tags": [
+      "final"
+    ],
+    "difficulty": "media",
+    "missable": false,
+    "steps": [
+      "No ataque final à Cidade Alta, um dragão vermelho dominado pelo Absoluto ataca o grupo.",
+      "Use os aliados convocados e o terreno para derrubá-lo.",
+      "Mate o dragão vermelho antes de prosseguir até o cérebro."
+    ]
+  },
+  {
+    "id": "crash-landing",
+    "steamApiName": "BG3_Quest40",
+    "name": "Pouso Forçado",
+    "nameEn": "Crash Landing",
+    "description": "Na Via do Draco, espere até que o dragão esteja no meio do voo, então derrube-o do céu... BUM!",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/92eff966f9b0d8eb71b9529a0b74e6c075bff2f9.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/2b0e8ab079a7685f97242ad57017ea366e72a53a.jpg",
+    "hidden": false,
+    "category": "ato3",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "dificil",
+    "missable": true,
+    "steps": [
+      "Ato 3: chegue à Via do Draco (Wyrmway) pela prisão da Fortaleza Rocha de Wyrm e enfrente o dragão Ansur.",
+      "Por volta da metade da vida, Ansur levanta voo e carrega a Nova do Coração da Tempestade (Stormheart Nova).",
+      "Mate-o enquanto ele está no ar, com o máximo de dano de explosão (Velocidade, Poção de Velocidade, Flecha Mata-Dragões)."
+    ],
+    "tips": "Espalhe o grupo por causa do sopro. Salve antes, porque já houve relatos de bugs nessa luta."
+  },
+  {
+    "id": "bottoms-up",
+    "steamApiName": "BG3_Quest41",
+    "name": "Vira, Vira, Vira",
+    "nameEn": "Bottoms Up",
+    "description": "Faça um descanso longo usando apenas álcool. Uma tradição anã.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/a9ee13ee9d602b4f3b3957546e3df09117050eae.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/6036bb70d5b47b414c6412bdb4f893ccfa5238a4.jpg",
+    "hidden": false,
+    "category": "geral",
+    "tags": [],
+    "difficulty": "facil",
+    "missable": false,
+    "steps": [
+      "Junte bebidas alcoólicas (vinho, cerveja, hidromel, licores) até somar 40 pontos de suprimento.",
+      "No Descanso Longo, escolha os suprimentos manualmente.",
+      "Selecione apenas bebidas alcoólicas e confirme o descanso."
+    ]
+  },
+  {
+    "id": "shove-off",
+    "steamApiName": "BG3_Quest42",
+    "name": "Empurrão Mortal",
+    "nameEn": "Shove Off",
+    "description": "Mate uma criatura com dano de queda.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/fc95da156e92c9d6f0955236d77bbe07e36f06e9.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/80d10c6bd718fa0222d5c149ca25511dca67798d.jpg",
+    "hidden": false,
+    "category": "geral",
+    "tags": [],
+    "difficulty": "facil",
+    "missable": false,
+    "steps": [
+      "Ponha um inimigo perto de um penhasco ou abismo.",
+      "Use a ação Empurrar (Shove) ou magias que empurram, como Onda Trovejante (Thunderwave) e Rajada Mística com Rajada Repulsora.",
+      "O inimigo tem que morrer pelo dano de queda."
+    ],
+    "tips": "A Subterrânea e a Forja Grym, no Ato 1, têm muitos abismos."
+  },
+  {
+    "id": "bookworm",
+    "steamApiName": "BG3_Quest43",
+    "name": "Leitura Voraz",
+    "nameEn": "Bookworm",
+    "description": "Leia 100 livros diferentes em uma única aventura. Heroísmo não se resume a missões ousadas.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/b668429392fd2600ae86857e11eef003b78c411f.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/44a9e19248d43300515c3575f0c5bd0a9813ee97.jpg",
+    "hidden": false,
+    "category": "geral",
+    "tags": [
+      "cumulativa"
+    ],
+    "difficulty": "media",
+    "missable": false,
+    "steps": [
+      "Leia todo livro que encontrar: abra-o pelo inventário ou direto no mundo.",
+      "Livros, tomos e diários contam. Os mesmos livros em lugares diferentes contam só uma vez.",
+      "Bibliotecas e casas de nobres nos Atos 2 e 3 ajudam a chegar aos 100."
+    ],
+    "tips": "Comece desde o Ato 1. Livros perdíveis de atos anteriores fazem falta."
+  },
+  {
+    "id": "punch-drunk",
+    "steamApiName": "BG3_Quest44",
+    "name": "Briga de Bar",
+    "nameEn": "Punch Drunk",
+    "description": "Derrote vinte oponentes enquanto um personagem do grupo estiver bêbado.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/9910e006d713e405320082f4a9f576cabdc7e6c0.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/72d53386ef52ab6412d935ec89de7c1565474924.jpg",
+    "hidden": false,
+    "category": "geral",
+    "tags": [
+      "cumulativa"
+    ],
+    "difficulty": "media",
+    "missable": false,
+    "steps": [
+      "Um membro do grupo precisa estar bêbado ao dar o golpe final. Beba álcool dos Suprimentos de Acampamento antes ou durante o combate.",
+      "Derrote 20 inimigos assim, somando ao longo da jogada.",
+      "Atalho no Ato 2: nas Terras Amaldiçoadas pela Sombra, interaja com o corvo morto em X: 29, Y: 118 para fazer surgir vários corvos com 1 de vida e use Guardiões Espirituais ou Despedaçar (Shatter)."
+    ],
+    "tips": "Alternativa no Ato 3: os ratos da missão do Armazém de Roveer."
+  },
+  {
+    "id": "fetch-quest",
+    "steamApiName": "BG3_Quest45",
+    "name": "Vai Pegar!",
+    "nameEn": "Fetch Quest",
+    "description": "Brinque de buscar com Coçada – o melhor cachorro dos reinos.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/86a026938f983aa2e170f106e5b7d9eee3b7b3e7.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/0128504fc4ae9e6c812338ce0569c0c3330f61cb.jpg",
+    "hidden": false,
+    "category": "companheiros",
+    "tags": [],
+    "difficulty": "facil",
+    "missable": false,
+    "steps": [
+      "Ato 1: recrute Coçada (Scratch), o cachorro junto ao corpo do dono a nordeste da Vila Arruinada (perto de X: 80, Y: 477).",
+      "Pegue a bola dele, perto do corpo, passando em um teste (Lidar com Animais, Prestidigitação ou similar).",
+      "No acampamento, arremesse a bola perto de Coçada. Quando ele a trouxer de volta, a conquista desbloqueia."
+    ]
+  },
+  {
+    "id": "repairing-the-weave",
+    "steamApiName": "BG3_Quest46",
+    "name": "Reparando a Trama",
+    "nameEn": "Repairing the Weave",
+    "description": "Estabilize a esfera de Netheril de Gale.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/f202f039116ecee22d8aaacee24370a55f1983dd.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/b1dd3bd0aefbcab6e7c7de016bbed582ca6ec91f.jpg",
+    "hidden": true,
+    "category": "companheiros",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "media",
+    "missable": true,
+    "steps": [
+      "Recrute Gale (no portal da praia, logo após a queda do nautiloide) e mantenha-o no grupo ou no acampamento.",
+      "Siga a missão pessoal dele, O Mago de Águas Profundas (The Wizard of Waterdeep), alimentando o orbe com itens mágicos quando ele pedir.",
+      "Não deixe o orbe detonar e conclua a história de Gale. A conquista pode aparecer só no fim do jogo."
+    ],
+    "tips": "Os relatos sobre o gatilho exato divergem. Manter Gale vivo e não explodir o orbe é o caminho mais citado."
+  },
+  {
+    "id": "the-lich-queens-wrath",
+    "steamApiName": "BG3_Quest47",
+    "name": "A Ira da Rainha Lich",
+    "nameEn": "The Lich-Queen's Wrath",
+    "description": "Una-se a Voss contra a rainha-deusa githyanki. Boa sorte.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/7944771c84a4ee57b9332b25dfeb9a7c0dea1cb8.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/9de27a7ba09b51e6e167626e76d66c98a3a7b33a.jpg",
+    "hidden": true,
+    "category": "companheiros",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "media",
+    "missable": true,
+    "steps": [
+      "Leve Lae'zel no grupo durante a missão dela até o confronto com Vlaakith (Ato 3, Mosteiro Rosamanhã/Creche).",
+      "Quando a rainha pedir para destruir a presença dentro do artefato, aceite entrar, mas não mate o seu guardião.",
+      "Faça descansos longos até Kith'rak Voss aparecer no acampamento propondo aliança contra a rainha-deusa.",
+      "Aceite a aliança com Lae'zel presente."
+    ]
+  },
+  {
+    "id": "to-bloom-in-darkest-night",
+    "steamApiName": "BG3_Quest48",
+    "name": "Florescer na Noite Mais Escura",
+    "nameEn": "To Bloom in Darkest Night",
+    "description": "Presenteie Umbralma com uma orquídea noturna. A gente sempre soube que ela era sensível.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/f074708db163ec1cf253953b7fe4cc32e929657c.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/2f32c004f552e9bc735ddb7d11b477e01152ab5a.jpg",
+    "hidden": true,
+    "category": "companheiros",
+    "tags": [],
+    "difficulty": "facil",
+    "missable": false,
+    "steps": [
+      "Ato 2: nas Terras Amaldiçoadas pela Sombra, pegue uma Orquídea Noturna (Night Orchid). Há uma em X: 56, Y: 175 e outra em X: 40, Y: 36, perto do ponto de viagem do Campo de Batalha Sombrio.",
+      "Fale com Umbralma (Shadowheart) e dê a flor a ela pela opção de diálogo."
+    ]
+  },
+  {
+    "id": "hot-date",
+    "steamApiName": "BG3_Quest49",
+    "name": "Encontro Tórrido",
+    "nameEn": "Hot Date",
+    "description": "Ir para um encontro com a Karlach – isso sim é brincar com fogo.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/821fec5fcfe5336a83f02d966ae5fded0a66af3a.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/156eb6ece98b877ab0bbe8fb72a84022ba3b9b90.jpg",
+    "hidden": true,
+    "category": "companheiros",
+    "tags": [
+      "perdivel",
+      "romance"
+    ],
+    "difficulty": "media",
+    "missable": true,
+    "steps": [
+      "Recrute Karlach no Ato 1 e mantenha a aprovação alta.",
+      "Leve Ferro Infernal (Infernal Iron) a Dammon para consertar o motor dela (Atos 1 e 2).",
+      "Inicie o romance e, no Ato 3, aceite o encontro com Karlach quando ela convidar."
+    ]
+  },
+  {
+    "id": "just-a-nibble",
+    "steamApiName": "BG3_Quest50",
+    "name": "Só uma Mordidinha",
+    "nameEn": "Just a Nibble",
+    "description": "Deixe Astarion te morder. Ai!",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/884c0f57453132979551b5053fd3f03bb8176038.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/730ac43eb4f804a75356884351ad5dbe1f22fca0.jpg",
+    "hidden": true,
+    "category": "companheiros",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "facil",
+    "missable": true,
+    "steps": [
+      "Recrute Astarion no Ato 1 (na praia, perto do local da queda).",
+      "Faça descansos longos até a cena noturna em que ele tenta morder o protagonista.",
+      "Deixe-o morder. Recusar pode fechar essa oportunidade."
+    ]
+  },
+  {
+    "id": "loophole",
+    "steamApiName": "BG3_Quest51",
+    "name": "Brecha",
+    "nameEn": "Loophole",
+    "description": "Rompa o pacto de Wyll com Mizora.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/70972fff002e080bdd5b86295f0241448bfe2481.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/44deee9d0a5a22a45be261cff52fa97b140d33c9.jpg",
+    "hidden": true,
+    "category": "companheiros",
+    "tags": [
+      "perdivel"
+    ],
+    "difficulty": "media",
+    "missable": true,
+    "steps": [
+      "Recrute Wyll no Bosque Esmeralda (Ato 1) e avance a missão pessoal dele.",
+      "No Ato 3, quando Mizora o pressionar sobre o pacto, escolha \"Então rompa logo…\" e em seguida \"Rompa o pacto, Wyll…\".",
+      "Wyll rompe o pacto e a conquista desbloqueia."
+    ],
+    "tips": "Romper o pacto tem um custo: Mizora não ajuda mais a encontrar o pai de Wyll, embora ainda dê para salvá-lo."
+  },
+  {
+    "id": "embrace-your-urge",
+    "steamApiName": "BG3_Quest52",
+    "name": "Abrace o Impulso",
+    "nameEn": "Embrace Your Urge",
+    "description": "Torne-se a arma definitiva de Bhaal. Torne-se seu Algoz.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/db2318b9069c2c5210b8a5e7e9b9bfb1d4772133.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/e4c865a4a82aa1b049a782e349009664f4634d65.jpg",
+    "hidden": true,
+    "category": "historia",
+    "tags": [
+      "perdivel",
+      "dark-urge",
+      "outra-jogada"
+    ],
+    "difficulty": "dificil",
+    "missable": true,
+    "steps": [
+      "Comece uma jogada com a origem Impulso Sombrio (The Dark Urge).",
+      "Aceite os impulsos ao longo da campanha. A rota mais citada é matar Isobel durante o ataque à Pousada Última Luz, no Ato 2.",
+      "Outra rota citada pela bg3.wiki: matar o par romântico ou o companheiro mais próximo.",
+      "Ao receber a forma de Algoz (Slayer), faça um descanso longo. A conquista aparece ao acordar."
+    ],
+    "tips": "Matar Isobel falha Ninguém Fica Para Trás. Faça essas duas conquistas em jogadas diferentes."
+  },
+  {
+    "id": "critical-hit",
+    "steamApiName": "BG3_Quest53",
+    "name": "Acerto Crítico",
+    "nameEn": "Critical Hit",
+    "description": "Complete o jogo no modo estrategista.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/12f42b79f0e7e7c534f2aafe360a3247f4bd8df4.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/d92b5372fbf62e667c33d109edc0a28a6aa12383.jpg",
+    "hidden": false,
+    "category": "dificuldade",
+    "tags": [
+      "tatico",
+      "outra-jogada"
+    ],
+    "difficulty": "dificil",
+    "missable": false,
+    "steps": [
+      "Comece (ou troque para) a dificuldade Estrategista (Tactician).",
+      "Termine o jogo com qualquer final."
+    ],
+    "tips": "A conquista também desbloqueia ao zerar no Modo Honra."
+  },
+  {
+    "id": "foehammer",
+    "steamApiName": "BG3_Quest54",
+    "name": "Ponta de lança",
+    "nameEn": "Foehammer",
+    "description": "Complete o jogo no modo honra.",
+    "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/cfa3488b4ac501d846b14948b801c93c361a98fe.jpg",
+    "iconLocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1086940/0812cb6a6b9da0a844295409c1baaef2e0a69c4d.jpg",
+    "hidden": false,
+    "category": "dificuldade",
+    "tags": [
+      "modo-honra",
+      "outra-jogada"
+    ],
+    "difficulty": "dificil",
+    "missable": false,
+    "steps": [
+      "Comece uma jogada no Modo Honra: um único save automático, chefes com ações lendárias e regras mais duras.",
+      "Termine o jogo sem que o grupo inteiro morra. Se isso acontecer, a jogada vira Personalizada.",
+      "Zerar no Modo Honra também conta para Acerto Crítico (Estrategista)."
+    ],
+    "tips": "Faça depois de conhecer bem o jogo. Evite combates opcionais arriscados e use bem a preparação pré-luta."
+  }
+]

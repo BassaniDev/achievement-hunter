@@ -1,0 +1,21 @@
+.page {
+  min-height: 100vh;
+}
+
+.main {
+  padding-block: 20px 40px;
+}
+
+.loading {
+  padding: 40px 0;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.footer {
+  padding-block: 20px 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  color: var(--text-dim);
+  font-size: 12px;
+  text-align: center;
+}

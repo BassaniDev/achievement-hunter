@@ -1,0 +1,79 @@
+.header {
+  background: linear-gradient(180deg, #11151c, var(--bg-1));
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 60px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-size: 18px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.brand strong {
+  color: var(--accent);
+}
+
+.logo {
+  font-size: 22px;
+  filter: drop-shadow(0 0 8px rgba(212, 166, 74, 0.5));
+}
+
+.picker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pickerLabel {
+  font-size: 12px;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.picker select {
+  padding: 6px 10px;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.picker select {
+  min-width: 0;
+  max-width: 100%;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 520px) {
+  .brand {
+    font-size: 15px;
+    white-space: nowrap;
+  }
+
+  .pickerLabel {
+    display: none;
+  }
+
+  .picker {
+    min-width: 0;
+    flex: 0 1 160px;
+  }
+
+  .picker select {
+    width: 100%;
+  }
+}

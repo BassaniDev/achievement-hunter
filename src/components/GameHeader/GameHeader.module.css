@@ -1,0 +1,152 @@
+.hero {
+  position: relative;
+  background-color: var(--bg-1);
+  background-size: cover;
+  background-position: center 30%;
+  border-bottom: 1px solid rgba(212, 166, 74, 0.25);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(14, 17, 22, 0.96) 0%, rgba(14, 17, 22, 0.82) 45%, rgba(14, 17, 22, 0.55) 100%),
+    linear-gradient(0deg, var(--bg-0) 0%, transparent 40%);
+}
+
+.inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 32px;
+  align-items: center;
+  padding-block: 36px 32px;
+}
+
+.cover {
+  width: 100%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow), 0 0 0 1px rgba(212, 166, 74, 0.35);
+}
+
+.kicker {
+  margin: 0;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 4px 0 16px;
+  font-family: var(--font-display);
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 700;
+  line-height: 1.1;
+  color: #fff;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.6);
+}
+
+.progressRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.progressText {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 16px;
+}
+
+.progressText strong {
+  color: var(--text);
+  font-size: 20px;
+}
+
+.progressText .percent {
+  color: var(--accent-soft);
+}
+
+.platinum {
+  color: var(--accent-soft);
+  font-weight: 700;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.stats span {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.stats .alert span {
+  color: var(--danger);
+}
+
+.stats a {
+  text-decoration: none;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.actions button {
+  padding: 7px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: rgba(27, 40, 56, 0.85);
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.actions button:hover {
+  background: var(--steam-blue-dark);
+  border-color: var(--steam-blue);
+}
+
+.actions .danger:hover {
+  background: var(--danger-bg);
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.notice {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: var(--success);
+}
+
+.noticeError {
+  color: var(--danger);
+}
+
+@media (max-width: 820px) {
+  .inner {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding-block: 24px;
+  }
+
+  .cover {
+    max-width: 360px;
+  }
+}
